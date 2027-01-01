@@ -15,13 +15,13 @@
   <description>Consolerizer Spring Boot Tester</description>
   <properties>
     <java.version>25</java.version>
-    <jacoco-maven-plugin.version>0.8.14</jacoco-maven-plugin.version>
+    <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
     <coveralls-maven-plugin.version>4.3.0</coveralls-maven-plugin.version>
     <jaxb-api.version>2.3.1</jaxb-api.version>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <maven.compiler.source>${java.version}</maven.compiler.source>
     <maven.compiler.target>${java.version}</maven.compiler.target>
-    <maven-surefire-plugin.version>3.5.4</maven-surefire-plugin.version>
+    <maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
   </properties>
   <dependencies>
     <dependency>
